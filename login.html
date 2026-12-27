@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in — PineHR HRM Admin Dashboard Template</title>
+<meta name="description" content="PineHR sign-in screen — HRM admin dashboard template in HTML, CSS and JavaScript.">
+<link rel="icon" href="assets/icons/overview.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem("pinehr-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="icon" href="assets/icons/overview.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem("pinehr-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<div class="auth">
+  <section class="auth-side">
+    <div class="brand"><span class="brand-mark">P</span><b>PineHR</b></div>
+    <h1>People operations, without the corporate blue.</h1>
+    <p>Employee management, attendance, leave, recruitment and payroll UI in plain HTML, CSS and JavaScript. Zero build step.</p>
+    <div class="pulse" style="margin-top:28px;max-width:340px"><p class="pulse-title">People pulse</p>
+    <div class="pulse-bars"><i style="height:45%"></i><i style="height:62%"></i><i style="height:55%"></i><i style="height:78%"></i><i class="hot" style="height:96%"></i><i style="height:30%"></i><i style="height:22%"></i></div>
+    <p><b class="num">196</b> on site today at Northwind Studio</p></div>
+  </section>
+  <main class="auth-main">
+    <form class="auth-card" data-demo="Signed in (demo) — wire to your auth provider">
+      <div><h2>Welcome back</h2><p class="muted">Sign in to Northwind Studio</p></div>
+      <label class="field">Work email<input class="input" type="email" required placeholder="you@company.example" autocomplete="email"></label>
+      <label class="field">Password<input class="input" type="password" required placeholder="••••••••" autocomplete="current-password"></label>
+      <div style="display:flex;align-items:center;gap:9px">
+        <input class="check" type="checkbox" id="remember" checked><label for="remember">Remember me</label>
+        <a href="login.html" style="margin-left:auto;color:var(--muted)">Forgot password?</a></div>
+      <button class="btn primary" type="submit" style="justify-content:center;height:44px">Sign in</button>
+      <button class="btn" type="button" data-action="SSO is a demo action" style="justify-content:center;height:44px">Continue with SSO</button>
+      <p class="small muted" style="text-align:center">Demo sign-in screen. No credentials are sent anywhere.</p>
+      <p class="small" style="text-align:center"><a href="index.html">← Back to dashboard demo</a></p>
+    </form>
+  </main>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

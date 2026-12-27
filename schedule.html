@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shift schedule — PineHR HRM Admin Dashboard Template</title>
+<meta name="description" content="PineHR is an HTML, CSS and JavaScript HRMS admin dashboard UI kit: employee management, attendance, leave, recruitment kanban, payroll UI and dark mode.">
+<link rel="icon" href="assets/icons/overview.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem("pinehr-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/app.css">
+
+</head>
+<body>
+<div class="scrim"></div>
+<div class="shell">
+<aside class="sidebar" aria-label="Primary">
+  <div class="brand"><span class="brand-mark">P</span><b>PineHR</b></div>
+  <button class="workspace" type="button" data-action="Workspace switcher (demo)"><span class="avatar">N</span><span>Northwind Studio<small>248 people · Berlin</small></span><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg></button>
+  <div class="pulse" aria-label="People pulse">
+    <p class="pulse-title">People pulse</p>
+    <div class="pulse-bars"><i style="height:45%"></i><i style="height:62%"></i><i style="height:55%"></i><i style="height:78%"></i><i class="hot" style="height:96%"></i><i style="height:30%"></i><i style="height:22%"></i></div>
+    <p><b class="num">196</b> on site today · peak Thursday</p>
+  </div>
+  <nav class="nav"><p class="nav-title">Workspace</p><a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Overview</a><a href="employees.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3 2.9-4.5 5.5-4.5S13.7 16 14.5 19"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.3.2 3.7 1.6 4.2 4"/></svg>Employees<span class="count num">248</span></a><a href="attendance.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/><path d="m9 15.5 2 2 4-4.2"/></svg>Attendance</a><a href="leave.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 3v2.4M12 18.6V21M3 12h2.4M18.6 12H21M5.6 5.6l1.7 1.7M16.7 16.7l1.7 1.7M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7"/></svg>Leave<span class="count num">7</span></a><a href="schedule.html" class="active"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Shift schedule</a><p class="nav-title">Hiring & pay</p><a href="recruitment.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.2 7.2V19l-3.6-1.8v-5z"/></svg>Recruitment<span class="count num">32</span></a><a href="jobs.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8" width="17" height="11.5" rx="2"/><path d="M9 8V6.2A2.2 2.2 0 0 1 11.2 4h1.6A2.2 2.2 0 0 1 15 6.2V8M3.5 13h17"/></svg>Job openings<span class="count num">9</span></a><a href="payroll.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6.5" width="17" height="13" rx="2.5"/><path d="M3.5 10.5h17"/><circle cx="16.8" cy="15" r="1.1" fill="currentColor" stroke="none"/></svg>Payroll UI</a><a href="performance.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>Performance</a><p class="nav-title">Company</p><a href="org-chart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3.5" width="6" height="5" rx="1.2"/><rect x="3.5" y="15.5" width="6" height="5" rx="1.2"/><rect x="14.5" y="15.5" width="6" height="5" rx="1.2"/><path d="M12 8.5v3.5M6.5 15.5v-1.8a1.7 1.7 0 0 1 1.7-1.7h7.6a1.7 1.7 0 0 1 1.7 1.7v1.8"/></svg>Org chart</a><a href="self-service.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1-3.6 3.7-5.4 7-5.4s6 1.8 7 5.4"/></svg>Self-service</a><a href="settings.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h9M18 7h1M5 12h3M12 12h7M5 17h11M20 17h-1"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="17" r="2"/></svg>Settings & roles</a><a href="components.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"/></svg>Components & icons</a></nav>
+  <div class="side-foot"><b>Payroll run · December</b><p>UI preview only — review payslips before the 28th.</p>
+  <a class="btn lime sm" href="payroll.html">Review run</a></div>
+</aside>
+<div class="main">
+<header class="topbar">
+  <button class="icon-btn menu-btn" data-menu aria-label="Open navigation"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="search"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" placeholder="Search people, roles, requests…" aria-label="Search" data-palette-open readonly><kbd>⌘K</kbd></div>
+  <div class="top-actions">
+    <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+    <button class="icon-btn" data-action="3 unread notifications (demo)" aria-label="Notifications, 3 unread"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5v-5a6 6 0 0 1 12 0v5l1.5 3h-15z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg><span class="dot"></span></button>
+    <a class="btn primary" href="employees.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add employee</a>
+    <span class="avatar peach" title="Maya Chen, HR lead">MC</span>
+  </div>
+</header>
+<main class="content">
+<div class="page-head"><div><h1>Shift schedule</h1><p>Week of 29 December · Operations & Support</p></div><div class="spacer"></div><button class="btn" data-action="Copied last week (demo)">Copy last week</button><button class="btn primary" data-action="Schedule published (demo)">Publish schedule</button></div><section class="card"><div class="card-head"><div><h2>This week</h2><p>Coverage target: 3+ people per day</p></div>
+    <div class="spacer"></div><span class="badge green">Coverage met</span></div>
+    <div class="table-wrap"><table><thead><tr><th>Employee</th><th>Mon 29</th><th>Tue 30</th><th>Wed 31</th><th>Thu 1</th><th>Fri 2</th></tr></thead>
+    <tbody><tr><td><div class="person"><span class="avatar peach">AO</span><b>Amara Osei</b></div></td><td><span class="badge green">09–17</span></td><td><span class="badge green">09–17</span></td><td><span class="badge blue">Remote</span></td><td><span class="badge green">09–17</span></td><td><span class="badge neutral">Off</span></td></tr><tr><td><div class="person"><span class="avatar sage">OH</span><b>Omar Haddad</b></div></td><td><span class="badge green">08–16</span></td><td><span class="badge green">08–16</span></td><td><span class="badge green">08–16</span></td><td><span class="badge neutral">Off</span></td><td><span class="badge green">10–18</span></td></tr><tr><td><div class="person"><span class="avatar sky">KT</span><b>Kenji Tanaka</b></div></td><td><span class="badge blue">Remote</span></td><td><span class="badge blue">Remote</span></td><td><span class="badge green">09–17</span></td><td><span class="badge blue">Remote</span></td><td><span class="badge blue">Remote</span></td></tr><tr><td><div class="person"><span class="avatar rose">SR</span><b>Sofia Rossi</b></div></td><td><span class="badge green">09–17</span></td><td><span class="badge neutral">Off</span></td><td><span class="badge green">09–17</span></td><td><span class="badge green">09–17</span></td><td><span class="badge green">09–17</span></td></tr><tr><td><div class="person"><span class="avatar lilac">LM</span><b>Leo Martins</b></div></td><td><span class="badge amber">Leave</span></td><td><span class="badge amber">Leave</span></td><td><span class="badge amber">Leave</span></td><td><span class="badge amber">Leave</span></td><td><span class="badge amber">Leave</span></td></tr></tbody></table></div>
+    <p class="small muted" style="margin-top:14px">2 swap requests waiting — Omar ↔ Kenji (Tue), Sofia → Amara (Fri).
+    <button class="btn sm ghost" data-action="Swaps approved (demo)">Approve both</button></p></section>
+    <div class="grid c3">
+      <section class="card"><div class="card-head"><h2>Open shifts</h2></div><p class="serif num" style="font-size:32px">4</p><p class="muted small">New Year week, support desk</p></section>
+      <section class="card"><div class="card-head"><h2>Overtime</h2></div><p class="serif num" style="font-size:32px">18h</p><p class="muted small">This month, within policy</p></section>
+      <section class="card"><div class="card-head"><h2>Swap requests</h2></div><p class="serif num" style="font-size:32px">2</p><p class="muted small">Both have cover confirmed</p></section>
+    </div>
+</main>
+</div>
+</div>
+<div class="palette" role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="palette-box"><input type="search" placeholder="Jump to a page…" aria-label="Jump to a page"><a href="index.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Overview</a><a href="employees.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Employees</a><a href="employee-profile.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Employee profile</a><a href="attendance.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Attendance</a><a href="leave.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Leave</a><a href="schedule.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Shift schedule</a><a href="recruitment.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Recruitment</a><a href="jobs.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Job openings</a><a href="payroll.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Payroll UI</a><a href="performance.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Performance</a><a href="org-chart.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Org chart</a><a href="settings.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Settings & roles</a><a href="self-service.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Self-service</a><a href="components.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Components & icons</a><a href="login.html"><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>Sign in</a></div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
